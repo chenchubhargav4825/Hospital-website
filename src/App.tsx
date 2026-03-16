@@ -29,6 +29,7 @@ import {
   Zap
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import ClinicBanner from './ClinicBanner';
 
 const TESTIMONIALS = [
   {
@@ -281,20 +282,15 @@ export default function App() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="relative"
             >
-              <div className="aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.1)] relative z-10 border-8 border-white">
-                <img 
-                  src="src/ChatGPT Image Mar 8, 2026, 07_06_03 PM.png" 
-                  alt="Lily Clinic Banner" 
-                  className="w-full h-full object-contain bg-medical-ink"
-                  referrerPolicy="no-referrer"
-                />
+              <div className="aspect-[4/3] relative z-10 overflow-hidden rounded-[2.5rem]">
+                <ClinicBanner />
               </div>
               
               {/* Floating Trust Card */}
               <motion.div 
                 animate={{ y: [0, -10, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -bottom-10 -left-10 bg-white p-6 rounded-3xl shadow-2xl z-20 border border-slate-100 hidden sm:block"
+                className="absolute -bottom-32 left-1/2 -translate-x-1/2 bg-white p-6 rounded-3xl shadow-2xl z-20 border border-slate-100 hidden sm:block w-max"
               >
                 <div className="flex items-center gap-4">
                   <div className="w-14 h-14 bg-medical-green-light rounded-2xl flex items-center justify-center">
